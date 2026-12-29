@@ -123,7 +123,7 @@ src/test/resources/
   data/       pricing-cases.json
 scripts/      ci_summary.py · summarize_benchmark.py
 .github/workflows/ci.yml           # smoke → full suite → summary; separate benchmark job
-docs/         CASE_STUDY.md · LINKEDIN_POST.md · PUBLISHING_CHECKLIST.md
+docs/         CASE_STUDY.md
 ```
 
 ## About this project
