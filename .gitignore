@@ -5,3 +5,7 @@ target/
 .DS_Store
 *.log
 .env
+
+# Private notes
+docs/LINKEDIN_POST.md
+docs/PUBLISHING_CHECKLIST.md
